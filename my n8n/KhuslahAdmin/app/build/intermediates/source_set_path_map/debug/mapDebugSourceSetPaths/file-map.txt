@@ -1,0 +1,57 @@
+com.khuslah.admin.app-lifecycle-viewmodel-release-0 C:\Users\PC\.gradle\caches\9.0.0\transforms\03f4fe20d09c03f003153fd48e59c495\transformed\lifecycle-viewmodel-release\res
+com.khuslah.admin.app-ui-tooling-data-release-1 C:\Users\PC\.gradle\caches\9.0.0\transforms\048b02862c710c34b480f76500e55a0e\transformed\ui-tooling-data-release\res
+com.khuslah.admin.app-ui-graphics-release-2 C:\Users\PC\.gradle\caches\9.0.0\transforms\072c394572604434568de12918aa7a31\transformed\ui-graphics-release\res
+com.khuslah.admin.app-navigation-common-2.7.7-3 C:\Users\PC\.gradle\caches\9.0.0\transforms\085ff64fe7d17a53b96927a2a760e613\transformed\navigation-common-2.7.7\res
+com.khuslah.admin.app-foundation-release-4 C:\Users\PC\.gradle\caches\9.0.0\transforms\0a615ac7e4a11299b627961919ff6158\transformed\foundation-release\res
+com.khuslah.admin.app-lifecycle-viewmodel-compose-release-5 C:\Users\PC\.gradle\caches\9.0.0\transforms\0ae42f03583148449b73f1822fa3d900\transformed\lifecycle-viewmodel-compose-release\res
+com.khuslah.admin.app-fragment-1.5.1-6 C:\Users\PC\.gradle\caches\9.0.0\transforms\1231e4f6a1841b7bfe10abfce056667c\transformed\fragment-1.5.1\res
+com.khuslah.admin.app-lifecycle-runtime-release-7 C:\Users\PC\.gradle\caches\9.0.0\transforms\16625feab83ee97fb90bbe0753286220\transformed\lifecycle-runtime-release\res
+com.khuslah.admin.app-foundation-layout-release-8 C:\Users\PC\.gradle\caches\9.0.0\transforms\184366fe92dae95107fb3b2cfab9f89a\transformed\foundation-layout-release\res
+com.khuslah.admin.app-ui-tooling-preview-release-9 C:\Users\PC\.gradle\caches\9.0.0\transforms\33559452215b8ad22f6ba091ce783f6e\transformed\ui-tooling-preview-release\res
+com.khuslah.admin.app-ui-geometry-release-10 C:\Users\PC\.gradle\caches\9.0.0\transforms\3778cb4123bb96d93708cce0b8c4708f\transformed\ui-geometry-release\res
+com.khuslah.admin.app-lifecycle-livedata-2.8.3-11 C:\Users\PC\.gradle\caches\9.0.0\transforms\3858afb8996024f46ece699f4e1f5fb1\transformed\lifecycle-livedata-2.8.3\res
+com.khuslah.admin.app-hilt-navigation-compose-1.2.0-12 C:\Users\PC\.gradle\caches\9.0.0\transforms\38f9e9c17aadd1a49cef5d868d02d6c4\transformed\hilt-navigation-compose-1.2.0\res
+com.khuslah.admin.app-activity-compose-1.9.0-13 C:\Users\PC\.gradle\caches\9.0.0\transforms\3932c681b3aec111ec88bf1329ae03af\transformed\activity-compose-1.9.0\res
+com.khuslah.admin.app-material-icons-extended-release-14 C:\Users\PC\.gradle\caches\9.0.0\transforms\48f3b1847d4de5e73ac2e984c9fe1517\transformed\material-icons-extended-release\res
+com.khuslah.admin.app-navigation-common-ktx-2.7.7-15 C:\Users\PC\.gradle\caches\9.0.0\transforms\48f756d6dbcbd25702702f3986675a1e\transformed\navigation-common-ktx-2.7.7\res
+com.khuslah.admin.app-core-ktx-1.13.1-16 C:\Users\PC\.gradle\caches\9.0.0\transforms\50dbab618959fc8cd8c8a8f09deef20e\transformed\core-ktx-1.13.1\res
+com.khuslah.admin.app-ui-release-17 C:\Users\PC\.gradle\caches\9.0.0\transforms\599dac5bc99b330e2cdf1c1b8dff858c\transformed\ui-release\res
+com.khuslah.admin.app-emoji2-1.3.0-18 C:\Users\PC\.gradle\caches\9.0.0\transforms\5af250530c683b9d7ead6273db65138e\transformed\emoji2-1.3.0\res
+com.khuslah.admin.app-core-runtime-2.2.0-19 C:\Users\PC\.gradle\caches\9.0.0\transforms\5b0802d1bb146740f6af27c1107e2f85\transformed\core-runtime-2.2.0\res
+com.khuslah.admin.app-startup-runtime-1.1.1-20 C:\Users\PC\.gradle\caches\9.0.0\transforms\66dd515f54086345989a345d19168c8d\transformed\startup-runtime-1.1.1\res
+com.khuslah.admin.app-annotation-experimental-1.4.0-21 C:\Users\PC\.gradle\caches\9.0.0\transforms\7491c3e3919d9153ddf41756f12cc946\transformed\annotation-experimental-1.4.0\res
+com.khuslah.admin.app-ui-tooling-release-22 C:\Users\PC\.gradle\caches\9.0.0\transforms\7cca12769a3cf95cc99b9fc0668a7cc3\transformed\ui-tooling-release\res
+com.khuslah.admin.app-lifecycle-runtime-ktx-release-23 C:\Users\PC\.gradle\caches\9.0.0\transforms\83a831c5b0c16a104046ceced9acb38e\transformed\lifecycle-runtime-ktx-release\res
+com.khuslah.admin.app-runtime-saveable-release-24 C:\Users\PC\.gradle\caches\9.0.0\transforms\8bad4618f4063fbd211d802c8af1969d\transformed\runtime-saveable-release\res
+com.khuslah.admin.app-lifecycle-viewmodel-ktx-2.8.3-25 C:\Users\PC\.gradle\caches\9.0.0\transforms\8c226de1ea6f17ff5ccec3d33984bd69\transformed\lifecycle-viewmodel-ktx-2.8.3\res
+com.khuslah.admin.app-lifecycle-livedata-core-2.8.3-26 C:\Users\PC\.gradle\caches\9.0.0\transforms\8c9c21c9d98d3c3fd66fbcbaa5ac28a2\transformed\lifecycle-livedata-core-2.8.3\res
+com.khuslah.admin.app-material3-release-27 C:\Users\PC\.gradle\caches\9.0.0\transforms\8d9b52dc50c86e0bf717bbe536b1b69f\transformed\material3-release\res
+com.khuslah.admin.app-activity-ktx-1.9.0-28 C:\Users\PC\.gradle\caches\9.0.0\transforms\902762f5bc91d2edf715a6c76549ac61\transformed\activity-ktx-1.9.0\res
+com.khuslah.admin.app-savedstate-ktx-1.2.1-29 C:\Users\PC\.gradle\caches\9.0.0\transforms\93a0f79dc58c350589c79df0420f057e\transformed\savedstate-ktx-1.2.1\res
+com.khuslah.admin.app-navigation-runtime-2.7.7-30 C:\Users\PC\.gradle\caches\9.0.0\transforms\96595770bae5b3a36296fd21a36c7582\transformed\navigation-runtime-2.7.7\res
+com.khuslah.admin.app-ui-unit-release-31 C:\Users\PC\.gradle\caches\9.0.0\transforms\9a8d96a7431587bc5ba79e9dbaf8112a\transformed\ui-unit-release\res
+com.khuslah.admin.app-profileinstaller-1.3.1-32 C:\Users\PC\.gradle\caches\9.0.0\transforms\9afb6763bd54b0eaeb5b74674e91a94f\transformed\profileinstaller-1.3.1\res
+com.khuslah.admin.app-material-icons-core-release-33 C:\Users\PC\.gradle\caches\9.0.0\transforms\a81262bbf216bcd0e4cfaaf826a563a1\transformed\material-icons-core-release\res
+com.khuslah.admin.app-material-release-34 C:\Users\PC\.gradle\caches\9.0.0\transforms\a97f0e6329d3360c51c5b21fa64b28bd\transformed\material-release\res
+com.khuslah.admin.app-activity-1.9.0-35 C:\Users\PC\.gradle\caches\9.0.0\transforms\aa569256ba6ac52c65f088b2e7cf0a78\transformed\activity-1.9.0\res
+com.khuslah.admin.app-customview-poolingcontainer-1.0.0-36 C:\Users\PC\.gradle\caches\9.0.0\transforms\ac3725dffc3f9bc4e4dd60ec25d3a9ba\transformed\customview-poolingcontainer-1.0.0\res
+com.khuslah.admin.app-material-ripple-release-37 C:\Users\PC\.gradle\caches\9.0.0\transforms\b19757d3e5fd41567f369ef7a608a289\transformed\material-ripple-release\res
+com.khuslah.admin.app-ui-util-release-38 C:\Users\PC\.gradle\caches\9.0.0\transforms\bf0ffb054981cd525cc4f1b5e9ce0cbf\transformed\ui-util-release\res
+com.khuslah.admin.app-lifecycle-viewmodel-savedstate-2.8.3-39 C:\Users\PC\.gradle\caches\9.0.0\transforms\c5776d642bbd196b70eb726b0453fcc5\transformed\lifecycle-viewmodel-savedstate-2.8.3\res
+com.khuslah.admin.app-core-1.13.1-40 C:\Users\PC\.gradle\caches\9.0.0\transforms\c6f080be372ddfa83e5c3a0ce40019b5\transformed\core-1.13.1\res
+com.khuslah.admin.app-runtime-release-41 C:\Users\PC\.gradle\caches\9.0.0\transforms\c9fdcdc10886090e85b281e7c9f0a488\transformed\runtime-release\res
+com.khuslah.admin.app-lifecycle-livedata-core-ktx-2.8.3-42 C:\Users\PC\.gradle\caches\9.0.0\transforms\d12017978263a9d02a8f6d3c664209e5\transformed\lifecycle-livedata-core-ktx-2.8.3\res
+com.khuslah.admin.app-lifecycle-process-2.8.3-43 C:\Users\PC\.gradle\caches\9.0.0\transforms\d37da48d8994e3981ffc21bdb5727ceb\transformed\lifecycle-process-2.8.3\res
+com.khuslah.admin.app-navigation-runtime-ktx-2.7.7-44 C:\Users\PC\.gradle\caches\9.0.0\transforms\d4d37a6a49ded2b525aaa31a4c364f12\transformed\navigation-runtime-ktx-2.7.7\res
+com.khuslah.admin.app-savedstate-1.2.1-45 C:\Users\PC\.gradle\caches\9.0.0\transforms\d64cfe4048b80ad815a93a2d661ee286\transformed\savedstate-1.2.1\res
+com.khuslah.admin.app-animation-core-release-46 C:\Users\PC\.gradle\caches\9.0.0\transforms\e2f50f562463c85bb07b88b7832dd7ab\transformed\animation-core-release\res
+com.khuslah.admin.app-hilt-navigation-1.2.0-47 C:\Users\PC\.gradle\caches\9.0.0\transforms\ed4b5f3c12be7cfe06942a2dd7ee67e7\transformed\hilt-navigation-1.2.0\res
+com.khuslah.admin.app-ui-text-release-48 C:\Users\PC\.gradle\caches\9.0.0\transforms\fb708166a8d2a4c0623a0a5a5fd05ebb\transformed\ui-text-release\res
+com.khuslah.admin.app-navigation-compose-2.7.7-49 C:\Users\PC\.gradle\caches\9.0.0\transforms\fdb665574b86ab4675bba6b1f5793db5\transformed\navigation-compose-2.7.7\res
+com.khuslah.admin.app-animation-release-50 C:\Users\PC\.gradle\caches\9.0.0\transforms\ff1987fb922383db00b0e8a862428ed8\transformed\animation-release\res
+com.khuslah.admin.app-resValues-51 C:\Users\PC\Desktop\my n8n\KhuslahAdmin\app\build\generated\res\resValues\debug
+com.khuslah.admin.app-packageDebugResources-52 C:\Users\PC\Desktop\my n8n\KhuslahAdmin\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.khuslah.admin.app-packageDebugResources-53 C:\Users\PC\Desktop\my n8n\KhuslahAdmin\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.khuslah.admin.app-debug-54 C:\Users\PC\Desktop\my n8n\KhuslahAdmin\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.khuslah.admin.app-debug-55 C:\Users\PC\Desktop\my n8n\KhuslahAdmin\app\src\debug\res
+com.khuslah.admin.app-main-56 C:\Users\PC\Desktop\my n8n\KhuslahAdmin\app\src\main\res
